@@ -23,7 +23,7 @@ export default function LoginScreen() {
     setError("");
     try {
       await login(email.trim(), password);
-      router.replace("/");
+      router.dismissTo("/");
     } catch (e) {
       setError(e instanceof Error ? e.message : "Erreur de connexion");
     } finally {
